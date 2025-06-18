@@ -20,8 +20,8 @@ A documentação detalhada do sistema está disponível no arquivo PDF localizad
 ## Navegação Rápida
 
 - [Instruções de Uso](Instrucoes-de-Uso)
-- [Tecnologias Empregadas](Tecnologias Empregadas)
-- [Processo de Deploy](Processo de Deploy)
-- [Ferramentas Utilizadas](Ferramentas Utilizadas)
-- [Como Instalar o Sistema](Como Instalar o Sistema)
+- [Tecnologias Empregadas](Tecnologias-Empregadas)
+- [Processo de Deploy](Processo-de-Deploy)
+- [Ferramentas Utilizadas](Ferramentas-Utilizadas)
+- [Como Instalar o Sistema](Como-Instalar-o-Sistema)
 - [License](License)
