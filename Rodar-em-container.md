@@ -28,7 +28,7 @@ Siga estas etapas para colocar o TEDI\_Page em produção:
 3.  **Configure e Crie as Docker Secrets**:
     Para garantir a segurança das variáveis de ambiente, o projeto utiliza Docker Secrets.
 
-      * **Crie o arquivo `.env`**: Na raiz do diretório `Deploy`, crie um arquivo `.env` com todas as variáveis de ambiente necessárias para o Backend, conforme a seção [Como Instalar o Sistema](Como-Instalar-o-Sistema) - Passo 4 (Backend).
+      * **Crie o arquivo `.env`**: Na raiz do diretório `Deploy`, crie um arquivo `.env` com todas as variáveis de ambiente necessárias para o Backend, conforme a seção [Como Instalar o Sistema](Como-Instalar-o-Sistema) - Passo 3 (Backend).
 
       * **Gere a senha do usuário inicial**:
         Altere o arquivo `./postgresql/02_load_data.sql` para definir o e-mail e a senha do usuário administrador inicial. Para gerar o hash da senha, utilize o script `gerar-hash.js` localizado na mesma pasta `Deploy`.
