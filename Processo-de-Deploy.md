@@ -1,5 +1,3 @@
-# Processo de Deploy
-
 Este documento descreve como o projeto TEDI_Page é implantado em ambiente de produção.
 
 ## Pré-requisitos
