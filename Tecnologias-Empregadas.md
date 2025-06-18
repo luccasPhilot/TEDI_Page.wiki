@@ -1,4 +1,4 @@
-# Tecnologias Empregadas
+## Tecnologias Usadas
 
 Este projeto utiliza as seguintes tecnologias principais:
 
