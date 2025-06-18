@@ -1,5 +1,3 @@
-# Tecnologias Usadas
-
 Este projeto utiliza as seguintes tecnologias principais:
 
 | Tecnologia       | Descrição                                         |
