@@ -18,6 +18,15 @@ Este guia tem como objetivo orientar o uso básico do sistema TEDI_Page.
 - Todos os elementos foram projetados para serem acessíveis, com fontes legíveis e navegação simplificada.
 - Use o teclado para navegar entre os campos do formulário, facilitando o uso por pessoas com deficiência.
 
+## Portal do Administrador
+
+- Acesse `/login` e realize-o
+
+No portal é possivel: 
+- Gerenciar notícias
+- Gerenciar equipe
+- Verificar os cadastros de monitores
+
 ---
 
 Para dúvidas e suporte, entre em contato com a equipe do projeto TEDI.
