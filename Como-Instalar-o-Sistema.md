@@ -1,5 +1,3 @@
-# Como Instalar o Sistema Localmente
-
 Siga este guia detalhado para instalar e configurar o **TEDI_Page** em sua máquina local.
 
 -----
