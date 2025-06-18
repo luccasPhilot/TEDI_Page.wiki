@@ -21,7 +21,7 @@ A documentação detalhada do sistema está disponível no arquivo PDF localizad
 
 - [Instruções de Uso](Instrucoes-de-Uso)
 - [Tecnologias Empregadas](Tecnologias-Empregadas)
-- [Processo de Deploy](Processo-de-Deploy)
+- [Rodar em Container](Rodar-em-Container)
 - [Ferramentas Utilizadas](Ferramentas-Utilizadas)
 - [Como Instalar o Sistema](Como-Instalar-o-Sistema)
 - [License](License)
