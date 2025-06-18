@@ -19,9 +19,9 @@ A documentação detalhada do sistema está disponível no arquivo PDF localizad
 
 ## Navegação Rápida
 
-- [Instruções de Uso](Instrucoes_de_Uso.md)
-- [Tecnologias Empregadas](Tecnologias_Empregadas.md)
-- [Processo de Deploy](Processo_de_Deploy.md)
-- [Ferramentas Utilizadas](Ferramentas_Utilizadas.md)
-- [Como Instalar o Sistema](Como_Instalar_o_Sistema.md)
+- [Instruções de Uso](Instrucoes de Uso)
+- [Tecnologias Empregadas](Tecnologias Empregadas)
+- [Processo de Deploy](Processo de Deploy)
+- [Ferramentas Utilizadas](Ferramentas Utilizadas)
+- [Como Instalar o Sistema](Como Instalar o Sistema)
 - [License](License)
