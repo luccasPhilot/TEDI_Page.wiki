@@ -1,5 +1,3 @@
-# Instruções de Uso
-
 Este guia tem como objetivo orientar o uso básico do sistema TEDI_Page.
 
 ## Acesso ao Site
