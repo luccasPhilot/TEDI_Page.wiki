@@ -1,4 +1,4 @@
-## Welcome to the TEDI_Page Wiki!
+## Bem Vindos a Wiki do TEDI_Page!
 
 O projeto TEDI visa apoiar a inclusão digital e social da comunidade, especialmente dos idosos, por meio de um site intuitivo e acessível.
 
