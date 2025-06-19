@@ -13,8 +13,7 @@ A interface foi projetada para ser responsiva, acessível e de navegação simpl
 ## Documentação Completa
 
 A documentação detalhada do sistema está disponível no arquivo PDF localizado em:  
-`/Documentacao - Tedi/Documento de Projeto - TEDI.pdf`
-
+`/Documentacao - Tedi/Documento de Projeto - TEDI.pdf`: [Docs](https://github.com/luccasPhilot/TEDI_Page/blob/main/Documentacao%20-%20TEDI/Documento%20de%20Projeto%20-%20TEDI.pdf)
 ---
 
 ## Navegação Rápida
